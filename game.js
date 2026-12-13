@@ -482,14 +482,15 @@ class SameGame {
     }
 
     confirmNewGame() {
-        if (this.isResolvingMove || (this.isInProgress() && !window.confirm(t('confirmNewGame')))) {
+        // Allowed during the removal animation: startNewGame invalidates it via generation.
+        if (this.isInProgress() && !window.confirm(t('confirmNewGame'))) {
             return;
         }
         this.startNewGame();
     }
 
     changeMode(mode) {
-        if (!isMode(mode) || mode === this.mode || this.isResolvingMove) {
+        if (!isMode(mode) || mode === this.mode) {
             return;
         }
         if (this.isInProgress() && !window.confirm(t('confirmMode'))) {
