@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1e88e5"/>
+  <g font-family="Arial, sans-serif" font-size="110" font-weight="700" text-anchor="middle" fill="#fff">
+    <rect x="56" y="56" width="120" height="120" rx="24" fill="#e53935"/>
+    <text x="116" y="148">●</text>
+    <rect x="196" y="56" width="120" height="120" rx="24" fill="#e53935"/>
+    <text x="256" y="148">●</text>
+    <rect x="336" y="56" width="120" height="120" rx="24" fill="#43a047"/>
+    <text x="396" y="148">■</text>
+    <rect x="56" y="196" width="120" height="120" rx="24" fill="#fb8c00"/>
+    <text x="116" y="288">◆</text>
+    <rect x="196" y="196" width="120" height="120" rx="24" fill="#e53935"/>
+    <text x="256" y="288">●</text>
+    <rect x="336" y="196" width="120" height="120" rx="24" fill="#8e24aa"/>
+    <text x="396" y="288">★</text>
+    <rect x="56" y="336" width="120" height="120" rx="24" fill="#43a047"/>
+    <text x="116" y="428">■</text>
+    <rect x="196" y="336" width="120" height="120" rx="24" fill="#fb8c00"/>
+    <text x="256" y="428">◆</text>
+    <rect x="336" y="336" width="120" height="120" rx="24" fill="#fb8c00"/>
+    <text x="396" y="428">◆</text>
+  </g>
+</svg>

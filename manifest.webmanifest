@@ -1,0 +1,14 @@
+{
+  "name": "SameGame",
+  "short_name": "SameGame",
+  "description": "Tile puzzle: remove connected groups of same-colored tiles and clear the board",
+  "lang": "en",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#E3F2FD",
+  "theme_color": "#1e88e5",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
