@@ -1,6 +1,6 @@
 // Cache-first app shell. The whole shell is cached atomically per CACHE version, so files from
 // different releases are never mixed. Bump CACHE whenever any file in SHELL changes.
-const CACHE = 'samegame-v4';
+const CACHE = 'samegame-v5';
 const SHELL = ['./', 'index.html', 'styles.css', 'config.js', 'logic.js', 'game.js', 'manifest.webmanifest', 'icon.svg'];
 
 self.addEventListener('install', event => {
